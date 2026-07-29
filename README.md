@@ -16,4 +16,34 @@ This project aims to build a **Retrieval-Augmented Generation (RAG)**-based Ente
 - Vector store indexing and caching layers for efficient semantic search and retrieval.
 - Built-in evaluation workflows for measuring retrieval/QA performance.
 - Lightweight frontend integration with a Python app and Docker-ready deployment.
+### Application Architecture
+
+<img width="1536" height="1024" alt="rag_architecture" src="https://github.com/user-attachments/assets/a539b21a-1613-4669-8aff-1ff0c9d1373e" />
+
+### Application Demo
+to be uploaded
+### Metrics
+  **Performance metrics**
+   | Metric | Trace Count | LLM Latency (p99) | Total Tokens | Total Cost |
+   | :---: | :---: | :---: | :---: | :---: |
+   | Score | 1 | 3.65s | 841 | $0.01 |
+
+   | Metric | Before Caching | After Caching |
+   | :---: | :---: | :---: |
+   | Latency (API)| 8.23s | 4.49s |
+
+   | Metric | Tokens | Cost |
+   | :---: | :---: | :---: |
+   | After Reranking| 524 | $0.001575 |
+   
+   **Model Evaluation**
+   | Metric | Faithfulness | Answer Relevancy | Context Precision | Context Recall
+   | :--- | :---: | :---: | :---: | :---: |
+   | Score (Avg.) | 1.000 | 0.907 | 0.667 | 1.000 |
+
+  
+   
+   
+   
+
 
