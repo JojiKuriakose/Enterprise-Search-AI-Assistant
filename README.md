@@ -11,4 +11,9 @@ This project aims to build a **Retrieval-Augmented Generation (RAG)**-based Ente
 - **Evaluation**: RAGAS
 - **Deployment**: Docker Containers
 ### Key Features
+- Hybrid RAG backend with document ingestion, embedding-based retrieval, and LLM chaining.
+- Support for multiple document types and categories.
+- Vector store indexing and caching layers for efficient semantic search and retrieval.
+- Built-in evaluation workflows for measuring retrieval/QA performance.
+- Lightweight frontend integration with a Python app and Docker-ready deployment.
 
