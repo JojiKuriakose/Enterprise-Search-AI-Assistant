@@ -36,7 +36,7 @@ to be uploaded
    | :---: | :---: | :---: |
    | After Reranking| 524 | $0.001575 |
    
-   **Model Evaluation**
+   **Evaluation Metrics**
    | Metric | Faithfulness | Answer Relevancy | Context Precision | Context Recall
    | :--- | :---: | :---: | :---: | :---: |
    | Score (Avg.) | 1.000 | 0.907 | 0.667 | 1.000 |
