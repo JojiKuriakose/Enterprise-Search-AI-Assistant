@@ -1,4 +1,4 @@
-# Enterprise Search AI Assistant
+# Enterprise Policy Document Hybrid RAG
 ### Problem Statement
 Employees often struggle to quickly find accurate information from scattered internal company documents such as policies, FAQs, guides, handbooks, and announcements. This leads to wasted time, inconsistent answers, and reliance on manual searches or help from colleagues.
 ### Solution Overview
